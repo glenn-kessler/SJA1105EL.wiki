@@ -27,3 +27,4 @@ _each tag represents one dword (32 bits)_
 [vladimiroltean](https://github.com/vladimiroltean/sja1105-tool)
 , [nxp-archive](https://github.com/nxp-archive/openil_sja1105-tool)
 , [codeAurora repositories have migrated to GitHub](https://www.nxp.com/design/software/embedded-software/nxp-github:NXP-GITHUB)
+, [kernel.org](https://www.kernel.org/doc/html/latest/networking/dsa/sja1105.html)
