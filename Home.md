@@ -23,3 +23,6 @@ _each tag represents one dword (32 bits)_
 * BLOCK_11 | BLOCK_LEN | BLOCK_CRC | DATA | DATA | DATA | DATA | DATA | DATA | DATA | DATA | DATA | DATA | DATA_CRC
 * BLOCK_08 | BLOCK_LEN | BLOCK_CRC | DATA | DATA_CRC
 * BLOCK_08 | BLOCK_LEN | TOTAL_CRC
+# links
+[vladimiroltean](https://github.com/vladimiroltean/sja1105-tool)
+[nxp-archive](https://github.com/nxp-archive/openil_sja1105-tool)
