@@ -12,3 +12,14 @@ Welcome to the SJA1105EL wiki!
 * ___9.|__0Eh|__96|___54 (entries assumed to be the same count as table 4.)
 * __11.|__11h|_320|__224
 * __11.|__11h|__32|____1
+## example of one minimal configuration
+_each tag represents one dword (32 bits)_
+DEVICE_ID
+BLOCK_06 | BLOCK_LEN | BLOCK_CRC | DATA | DATA | DATA_CRC
+BLOCK_07 | BLOCK_LEN | BLOCK_CRC | DATA | DATA | DATA_CRC
+BLOCK_08 | BLOCK_LEN | BLOCK_CRC | DATA | DATA | DATA_CRC
+BLOCK_09 | BLOCK_LEN | BLOCK_CRC | DATA | DATA | DATA | DATA | DATA | DATA | DATA | DATA_CRC
+BLOCK_0E | BLOCK_LEN | BLOCK_CRC | DATA | DATA | DATA | DATA_CRC
+BLOCK_11 | BLOCK_LEN | BLOCK_CRC | DATA | DATA | DATA | DATA | DATA | DATA | DATA | DATA | DATA | DATA | DATA_CRC
+BLOCK_08 | BLOCK_LEN | BLOCK_CRC | DATA | DATA_CRC
+BLOCK_08 | BLOCK_LEN | TOTAL_CRC
